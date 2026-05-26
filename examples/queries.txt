@@ -1,0 +1,20 @@
+# Find all order_created events
+fields @timestamp, @message
+| filter message = "order_created"
+| sort @timestamp desc
+| limit 20
+
+# Count events by type
+fields message
+| stats count() by message
+| sort count() desc
+
+# Calculate average order amount
+fields amount
+| filter message = "order_created"
+| stats avg(amount) as avg_order, count() as total_orders
+
+# Track requests by correlation ID
+fields @timestamp, message, @message
+| filter correlation_id = "your-correlation-id"
+| sort @timestamp asc

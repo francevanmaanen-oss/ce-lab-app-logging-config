@@ -1,0 +1,19 @@
+[ec2-user@ip-172-31-1-43 ~]$ cat /home/ec2-user/app/package.json
+{
+  "name": "app",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "uuid": "^9.0.1",
+    "winston": "^3.19.0"
+  }
+}

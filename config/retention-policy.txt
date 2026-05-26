@@ -1,0 +1,1 @@
+Log group: /aws/application/api, Retention: 30 days
